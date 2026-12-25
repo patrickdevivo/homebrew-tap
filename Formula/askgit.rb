@@ -1,28 +1,28 @@
 class Askgit < Formula
   desc "Query local Git history with SQL"
   homepage "https://github.com/patrickdevivo/askgit"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.0/askgit-aarch64-apple-darwin.tar.gz"
-      sha256 "6daabdd4e1a69a68073b08118b13a029cbc224254c6078531548a141ee3addb4"
+      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.1/askgit-aarch64-apple-darwin.tar.gz"
+      sha256 "2cf9bea2b3943da683798ea4f238231e43ee68797470077ea7c0ece08bab581a"
     end
     on_intel do
-      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.0/askgit-x86_64-apple-darwin.tar.gz"
-      sha256 "878e3a215a05fe325c1d1e51dd24e324bee5bb17f59d68501a0b168d81fa9988"
+      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.1/askgit-x86_64-apple-darwin.tar.gz"
+      sha256 "165e38024973a3ca2b55244dbb48da4cd08d2c963bd478d27528852c76cb5186"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.0/askgit-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1548c38d7647cdd10e107096837aa37332589dc4730c91bea89df637370c6751"
+      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.1/askgit-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5af9fddd7e7d1d8b32147790ba7d26839922517edb4f88e85a84f024af101741"
     end
     on_intel do
-      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.0/askgit-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "258943c9d4d5908e91a70b453752f3e60e312002bdabb19182fc9cc50662b64e"
+      url "https://github.com/patrickdevivo/askgit/releases/download/v1.5.1/askgit-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4b2c089f1d53a11f43dd766f48a4384a9f4fa9810d0cd993de2ad0266ca8e16b"
     end
   end
 
